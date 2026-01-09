@@ -1,3 +1,7 @@
 nombre:Alan Yair Vera Aguilar 
 carrea: ird 
 edad: 18 años 
+
+hobbi: jugar videojugeos 
+color:negro 
+comida:pizza
